@@ -1,0 +1,7 @@
+[2026-02-16 09:20:17,751]	scripts.main_window	[INFO]	[ui] closeEvent: <PyQt5.QtGui.QCloseEvent object at 0x06B53C60>
+[2026-02-16 09:20:17,767]	scripts.main_window	[INFO]	[ui] accept_close
+[2026-02-16 09:20:17,767]	scripts.main_window	[INFO]	stop_main_thread
+[2026-02-16 09:20:17,767]	scripts.main_window	[ERROR]	main_thread is not running
+[2026-02-16 09:20:17,767]	scripts.main_window	[INFO]	stop_threads_and_processes
+[2026-02-16 09:20:17,942]	scripts.tools.main_utils	[WARNING]	app_loop finished with exit_code: 0
+[2026-02-16 09:20:17,942]	scripts.tools.main_utils	[INFO]	pidfile removed: C:\Users\User\AppData\Local\Temp\StalkerOnline_Launcher.pid
